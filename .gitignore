@@ -1,18 +1,92 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
+# ===============================
+# Core: keep SoapUI project XML
+# ===============================
+# We DO commit: *.xml project files
+# (No ignore rule needed for them.)
 
-# Other files and folders
+# ===============================
+# CI/Build Artifacts & Reports
+# ===============================
+reports/
+*.log
+*.tmp
+*.bak
+
+# SoapUI testrunner outputs (JUnit XML + HTML logs)
+**/TEST-*.xml
+**/*.html
+**/*.txt
+
+# ===============================
+# Downloaded Tools in CI
+# ===============================
+# SoapUI portable download/unpacked directory created by pipeline
+soapui/
+SoapUI-*.zip
+
+# If you ever cache other tools
+tools/
+*.exe
+*.msi
+*.deb
+*.rpm
+*.tar.gz
+*.tgz
+
+# ===============================
+# Environment / Secrets (local only)
+# ===============================
+# If you keep local properties or environment overrides, ignore them:
+*.local.properties
+*.env
+.env.*
+config/local/
+settings-local.xml
+
+# ===============================
+# IDEs / Editors
+# ===============================
+# VS Code
+.vscode/
+.history/
+*.code-workspace
+
+# IntelliJ / IDEA
+.idea/
+*.iml
+out/
+
+# Eclipse (if used)
+.project
+.classpath
 .settings/
 
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
+# ===============================
+# OS files
+# ===============================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
 
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Linux
+*~
+.nfs*
+
+# ===============================
+# Archives & Misc
+# ===============================
+*.zip
+*.7z
+*.rar
+*.gz
+*.bak
+*.swp
+*.swo
